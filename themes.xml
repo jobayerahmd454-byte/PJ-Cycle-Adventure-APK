@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PJCycleAdventure" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/meadow_green</item>
+        <item name="colorPrimaryDark">@color/meadow_dark</item>
+        <item name="colorAccent">@color/accent_orange</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

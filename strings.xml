@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PJ Cycle Adventure</string>
+    <string name="game_subtitle">2D Outdoor Bicycle Adventure</string>
+    <string name="play">PLAY</string>
+    <string name="settings">SETTINGS</string>
+    <string name="sound_on">SOUND: ON</string>
+    <string name="sound_off">SOUND: OFF</string>
+    <string name="resume">RESUME</string>
+    <string name="restart">RESTART</string>
+    <string name="main_menu">MAIN MENU</string>
+    <string name="game_over">GAME OVER</string>
+    <string name="paused">GAME PAUSED</string>
+    <string name="final_score">FINAL SCORE</string>
+    <string name="best_score">BEST SCORE</string>
+    <string name="level_1">1. Green Countryside</string>
+    <string name="level_2">2. Village Road</string>
+    <string name="level_3">3. Mountain Adventure</string>
+    <string name="btn_left">LEFT</string>
+    <string name="btn_right">RIGHT</string>
+    <string name="btn_jump">JUMP</string>
+    <string name="btn_brake">BRAKE</string>
+    <string name="btn_accel">BOOST</string>
+</resources>

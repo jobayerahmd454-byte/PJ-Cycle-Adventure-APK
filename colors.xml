@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sky_top">#38BDF8</color>
+    <color name="sky_bottom">#BAE6FD</color>
+    <color name="sun_gold">#FACC15</color>
+    <color name="meadow_green">#22C55E</color>
+    <color name="meadow_dark">#15803D</color>
+    <color name="road_surface">#475569</color>
+    <color name="road_edge">#94A3B8</color>
+    <color name="coin_gold">#F59E0B</color>
+    <color name="ui_panel">#F8FAFC</color>
+    <color name="ui_dark">#0F172A</color>
+    <color name="btn_left_bg">#2563EB</color>
+    <color name="btn_right_bg">#0284C7</color>
+    <color name="btn_jump_bg">#16A34A</color>
+    <color name="btn_brake_bg">#DC2626</color>
+    <color name="btn_accel_bg">#EA580C</color>
+    <color name="accent_orange">#F97316</color>
+</resources>
